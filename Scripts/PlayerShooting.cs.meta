@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 144aa6d26cdd1aa44bf66cc4edca3f18
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bulletPrefab: {instanceID: 0}
+  - laserSound: {fileID: 8300000, guid: 83c5235f4988ada4eabba3696f380979, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
